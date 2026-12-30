@@ -21,8 +21,8 @@ Hey there! I'm Usman, a full-stack web developer and content creator with a soli
   <summary>⚡ Recent Github Activity</summary>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#184](https://github.com/resend/resend-skills/pull/184) in [resend/resend-skills](https://github.com/resend/resend-skills)
-2. ❌ Closed PR [#7](https://github.com/max-programming/drizzle-query-logger/pull/7) in [max-programming/drizzle-query-logger](https://github.com/max-programming/drizzle-query-logger)
+1. ❗ Opened issue [#6651](https://github.com/CapSoftware/Cap/issues/6651) in [CapSoftware/Cap](https://github.com/CapSoftware/Cap)
+2. 💪 Opened PR [#184](https://github.com/resend/resend-skills/pull/184) in [resend/resend-skills](https://github.com/resend/resend-skills)
 3. 🔒 Closed issue [#11](https://github.com/max-programming/drizzle-query-logger/issues/11) in [max-programming/drizzle-query-logger](https://github.com/max-programming/drizzle-query-logger)
 4. 🎉 Merged PR [#1139](https://github.com/resend/resend-node/pull/1139) in [resend/resend-node](https://github.com/resend/resend-node)
 5. 🎉 Merged PR [#259](https://github.com/max-programming/hacktoberfest-projects/pull/259) in [max-programming/hacktoberfest-projects](https://github.com/max-programming/hacktoberfest-projects)
